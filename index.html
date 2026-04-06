@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jonathan Ngo — Director, Relationship Manager</title>
+<meta name="description" content="Director, Relationship Manager with 9+ years in financial services specializing in client retention, capital markets, and revenue expansion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --paper: #faf9f7;
+    --accent: #0f4c75;
+    --accent-light: #e8f0f6;
+    --muted: #6b6b6b;
+    --rule: #d4d0cb;
+    --highlight: #c9a227;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { font-size: 16px; scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* --- HEADER --- */
+  header {
+    background: var(--accent);
+    color: #fff;
+    padding: 3.5rem 1.5rem 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 20% 80%, rgba(255,255,255,.06) 0%, transparent 70%),
+      radial-gradient(ellipse 50% 40% at 80% 20%, rgba(255,255,255,.04) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 400;
+    letter-spacing: .02em;
+    margin-bottom: .3rem;
+    animation: fadeUp .7s ease both;
+  }
+  header .tagline {
+    font-size: 1.05rem;
+    font-weight: 300;
+    opacity: .85;
+    letter-spacing: .03em;
+    animation: fadeUp .7s ease .1s both;
+  }
+  header .contact-row {
+    margin-top: 1.4rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .6rem 1.6rem;
+    font-size: .88rem;
+    font-weight: 400;
+    animation: fadeUp .7s ease .2s both;
+  }
+  header .contact-row a {
+    color: rgba(255,255,255,.9);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,.25);
+    transition: border-color .2s;
+  }
+  header .contact-row a:hover { border-color: rgba(255,255,255,.7); }
+  header .contact-row span { color: rgba(255,255,255,.7); }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* --- MAIN CONTAINER --- */
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 1.5rem 4rem;
+  }
+
+  /* --- STATS BANNER --- */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+    margin: -1.8rem 0 2.5rem;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(0,0,0,.06);
+    animation: fadeUp .7s ease .35s both;
+  }
+  .stat {
+    background: #fff;
+    text-align: center;
+    padding: 1.2rem .5rem;
+  }
+  .stat .icon { font-size: 1.3rem; margin-bottom: .25rem; }
+  .stat .value {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.15rem;
+    color: var(--accent);
+  }
+  .stat .label {
+    font-size: .72rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--muted);
+    margin-top: .15rem;
+  }
+
+  /* --- SECTIONS --- */
+  section { margin-bottom: 2.4rem; }
+  section h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--accent);
+    padding-bottom: .45rem;
+    border-bottom: 2px solid var(--accent);
+    margin-bottom: 1.2rem;
+    display: inline-block;
+  }
+
+  .summary {
+    font-size: .97rem;
+    color: #333;
+    line-height: 1.75;
+  }
+
+  /* --- JOBS --- */
+  .job { margin-bottom: 1.8rem; }
+  .job-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .25rem .8rem;
+    margin-bottom: .55rem;
+  }
+  .job-title {
+    font-weight: 600;
+    font-size: 1.02rem;
+  }
+  .job-company { color: var(--accent); font-weight: 500; }
+  .job-meta {
+    font-size: .82rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .job ul {
+    list-style: none;
+    padding: 0;
+  }
+  .job li {
+    position: relative;
+    padding-left: 1.15rem;
+    margin-bottom: .45rem;
+    font-size: .92rem;
+    color: #333;
+  }
+  .job li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: .55rem;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--highlight);
+  }
+
+  /* --- SKILLS GRID --- */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: .8rem;
+  }
+  .skill-card {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 1rem 1.1rem;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .skill-card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 2px 10px rgba(15,76,117,.08);
+  }
+  .skill-card h3 {
+    font-size: .82rem;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    color: var(--accent);
+    margin-bottom: .4rem;
+    font-weight: 600;
+  }
+  .skill-card p {
+    font-size: .85rem;
+    color: #444;
+    line-height: 1.55;
+  }
+
+  /* --- EDUCATION --- */
+  .edu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .2rem 1rem;
+  }
+  .edu .degree { font-weight: 500; font-size: .95rem; }
+  .edu .school { color: var(--muted); font-size: .88rem; }
+
+  /* --- FOOTER --- */
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: .78rem;
+    color: var(--muted);
+    border-top: 1px solid var(--rule);
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
+  /* --- PRINT --- */
+  @media print {
+    header { padding: 1.5rem; }
+    .stats { box-shadow: none; }
+    body { font-size: 14px; }
+  }
+
+  /* --- MOBILE --- */
+  @media (max-width: 600px) {
+    header { padding: 2.5rem 1.2rem 2rem; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .job-header { flex-direction: column; }
+    .container { padding: 0 1.1rem 3rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Jonathan Ngo</h1>
+  <div class="tagline">Director, Relationship Manager · Finance &amp; Capital Markets</div>
+  <div class="contact-row">
+    <span>New York, NY</span>
+    <a href="tel:+14083344257">(408) 334-4257</a>
+    <a href="mailto:JonathanVNgo@gmail.com">JonathanVNgo@gmail.com</a>
+    <a href="https://linkedin.com/in/jonathanngo" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Key Stats -->
+  <div class="stats">
+    <div class="stat">
+      <div class="icon">📈</div>
+      <div class="value">100%</div>
+      <div class="label">Listings Retention</div>
+    </div>
+    <div class="stat">
+      <div class="icon">🏆</div>
+      <div class="value">Director</div>
+      <div class="label">Promoted in 2 Yrs</div>
+    </div>
+    <div class="stat">
+      <div class="icon">💼</div>
+      <div class="value">150+</div>
+      <div class="label">Client Accounts</div>
+    </div>
+    <div class="stat">
+      <div class="icon">🎤</div>
+      <div class="value">Speaker</div>
+      <div class="label">Small Cap Forum</div>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <section>
+    <h2>Professional Summary</h2>
+    <p class="summary">Director, Relationship Manager with 9+ years in financial services, specializing in client retention, capital markets, partnership &amp; collaboration, and revenue expansion across all companies. Proven ability to advise and consult with C-Suite, identify upsell opportunities, and build long-term relationships with the appropriate stakeholders at public companies. Experienced in capital markets, cross-functional collaboration across all teams, and providing a consultative approach that aligns with client business objectives.</p>
+  </section>
+
+  <!-- Experience -->
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <div><span class="job-title">Director, Senior Relationship Manager</span> <span class="job-company">· Nasdaq</span></div>
+        <div class="job-meta">New York, NY · Feb 2022 – Present</div>
+      </div>
+      <ul>
+        <li>Manage a portfolio of 150+ Nasdaq-listed companies, driving collaboration and identifying upsell through consultative C-Suite engagement.</li>
+        <li>Achieved 100% listings retention across all assigned accounts by proactively engaging with C-Suite and aligning solutions to evolving business objectives.</li>
+        <li>Identified and executed upsell and cross-sell opportunities, partnering with sales and product teams to expand commercial footprint across existing client relationships.</li>
+        <li>Understood capital market trends to provide actionable insights, enabling issuers to navigate complexity and make informed investment and operational decisions.</li>
+        <li>Moderated Nasdaq's Annual Small Cap Forum, engaging C-Suite executives and Investor Relations Officers in strategic dialogue on market trends and technology solutions.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div><span class="job-title">Senior Account Executive</span> <span class="job-company">· Bay View Funding</span></div>
+        <div class="job-meta">San Jose, CA · Jul 2019 – Feb 2022</div>
+      </div>
+      <ul>
+        <li>Managed a portfolio of institutional accounts end-to-end, overseeing credit risk, A/R, and loss mitigation while consistently identifying opportunities to grow existing business relationships.</li>
+        <li>Exceeded revenue targets through disciplined upsell strategies and delivery of value-added solutions tailored to the needs of C-Suite decision-makers and financial institution stakeholders.</li>
+        <li>Leveraged Salesforce CRM to track pipeline health, performance metrics, and account activity — optimizing workflows and ensuring consistent service quality across the client base.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div><span class="job-title">Lead Operations Specialist</span> <span class="job-company">· JPMorgan Chase</span></div>
+        <div class="job-meta">San Jose, CA · Jun 2017 – Jun 2019</div>
+      </div>
+      <ul>
+        <li>Maintained operational excellence and audit compliance in a high-volume financial services environment, supporting branch leadership in day-to-day management and client service delivery.</li>
+        <li>Trained and onboarded new hires, building a culture of compliance, efficiency, and outstanding client service across the team.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Account Management</h3>
+        <p>Enterprise Sales · Upsell &amp; Cross-Sell · Client Retention · Product Adoption</p>
+      </div>
+      <div class="skill-card">
+        <h3>Financial Markets</h3>
+        <p>Capital Markets · Equities · Risk Management · Digital Assets</p>
+      </div>
+      <div class="skill-card">
+        <h3>Technology</h3>
+        <p>Salesforce / CRM · Fintech Solutions · All Corporate Platforms</p>
+      </div>
+      <div class="skill-card">
+        <h3>Leadership</h3>
+        <p>C-Suite Advisory · Public Speaking · Cross-Functional Teams · Training &amp; Enablement</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section>
+    <h2>Education</h2>
+    <div class="edu">
+      <div class="degree">B.S. Marketing Sciences · Cum Laude</div>
+      <div class="school">San Jose State University · 2014–2016</div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  &copy; 2026 Jonathan Ngo
+</footer>
+
+</body>
+</html>
